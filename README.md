@@ -43,3 +43,11 @@ sf apex run test --target-org dairy-dev --test-level RunLocalTests
 
 ## Important scope
 This is a portfolio/reference implementation. A real production deployment should add org-specific sharing rules, validation policies, field-level security, automation governance, monitoring, and business-approved data retention controls. No proprietary customer data is included.
+
+## Project setup files
+`.gitignore`, `.forceignore` and `config/project-scratch-def.json` are standard Salesforce DX scaffolding. The scratch org definition has **not been deployed or tested** against a live org; adjust edition and features to match your metadata.
+
+```bash
+sf org create scratch -f config/project-scratch-def.json -a dairy-crm
+sf project deploy start
+```
