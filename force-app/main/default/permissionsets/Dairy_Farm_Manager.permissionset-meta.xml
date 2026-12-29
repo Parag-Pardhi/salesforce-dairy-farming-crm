@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldPermissions><editable>true</editable><field>Cattle__c.Farm__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Cattle__c.Health_Status__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Farm__c.Area_Acres__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Farm__c.Farmer__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Farmer__c.Phone__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Milk_Production__c.Cattle__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Milk_Production__c.Milk_Liters__c</field><readable>true</readable></fieldPermissions>
     <label>Dairy Farm Manager</label>
     <classAccesses><apexClass>DairyDashboardController</apexClass><enabled>true</enabled></classAccesses>
     <classAccesses><apexClass>MilkProductionService</apexClass><enabled>true</enabled></classAccesses>
